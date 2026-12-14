@@ -715,7 +715,7 @@ with st.sidebar:
         api_key = st.text_input("Gemini API key", value=os.getenv("GEMINI_API_KEY", ""),
                                 type="password",
                                 help="aistudio.google.com se free key. Ya .env me GEMINI_API_KEY.")
-        model = st.text_input("Model", value="gemini-2.5-flash")
+        model = st.text_input("Model", value="gemini 3.5-flash")
         base_url = ""
     else:
         base_url = st.text_input("Ollama URL", value="http://localhost:11434")
